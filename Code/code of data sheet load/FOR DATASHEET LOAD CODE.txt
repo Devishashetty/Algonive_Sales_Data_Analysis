@@ -1,0 +1,10 @@
+FOR DATASHEET LOAD CODE
+
+
+import pandas as pd
+
+# Load dataset from the archive folder (one level up)
+data = pd.read_csv("../archive/retail_sales_dataset.csv")
+
+print("✅ Dataset loaded successfully!")
+print(data.head())
